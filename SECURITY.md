@@ -72,6 +72,18 @@ Public discussions about IronCore security announcements and retrospectives will
 The members of the [IronCore Security Team](#ironcore-security-team) are subscribed to the private [IronCore Security mailing list](https://groups.linuxfoundation.org/g/ironcore-security) (reachable via [ironcore-security@groups.linuxfoundation.org](mailto:ironcore-security@groups.linuxfoundation.org)).
 -->
 
+## Supported Versions
+
+Only the latest release of each IronCore project is supported with security updates. Users should upgrade to the latest release to receive security fixes.
+
+## Response Process
+
+The IronCore Security Team will provide an initial response to each vulnerability report within 14 calendar days of receipt.
+
+## Commercial Intent
+
+This software is intended for commercial use.
+
 ## Open-Source Steward
 
 CRA stewardship: This project is supported under the Linux Foundation CRA stewardship framework, as described at https://www.linuxfoundation.org/security. Security vulnerabilities should be reported through the mechanisms described above, which we will coordinate with our CRA steward. For actively exploited vulnerabilities and severe incidents that may require CRA escalation, please use the project's emergency security reporting mechanisms as appropriate.
