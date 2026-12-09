@@ -38,7 +38,7 @@ IronCore has been donated to the NeoNephos Foundation, a Linux Foundation initia
 ## :busts_in_silhouette: Get Involved
 
 Thank you for considering to contribute to our project.
-To become an excellent contributor, check out our [contribution guidelines](https://github.com/ironcore-dev/ironcore/blob/main/docs/development/contribution.md) and our [open issues](https://github.com/issues?q=is%3Aopen+is%3Aissue+org%3Aironcore-dev+archived%3Afalse+).
+To become an excellent contributor, check out our [contribution guidelines](https://ironcore.dev/community/contributing.html) and our [open issues](https://github.com/issues?q=is%3Aopen+is%3Aissue+org%3Aironcore-dev+archived%3Afalse+).
 
 ## :blue_heart: Code of Conduct
 
@@ -46,7 +46,7 @@ To facilitate a nice environment for all, check out [our Code of Conduct](https:
 
 ## :books: Learn More
 
-To learn more about IronCore, check out the [official documentation](https://ironcore-dev.github.io)!
+To learn more about IronCore, check out the [official documentation](https://ironcore.dev)!
 
 <p align="center">
   <img alt="Bundesministerium für Wirtschaft und Energie (BMWE)-EU funding logo" src="https://apeirora.eu/assets/img/BMWK-EU.png" width="400"/>
